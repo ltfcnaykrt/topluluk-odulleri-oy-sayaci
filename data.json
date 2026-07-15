@@ -1,0 +1,16 @@
+{
+  "categories": [
+    {
+      "id": "cat_taninir",
+      "name": "Yılın En Tanınır ve En İyi Çıkış Yapan Topluluğu Aday Toplulukları"
+    },
+    {
+      "id": "cat_sosyal",
+      "name": "Yılın Sosyal Medyayı En İyi Yöneten Topluluğu Aday Toplulukları"
+    },
+    {
+      "id": "cat_etkinlik",
+      "name": "Yılın En Yüksek Katılımlı Etkinliğini Düzenleyen Topluluğu Aday Toplulukları"
+    }
+  ]
+}

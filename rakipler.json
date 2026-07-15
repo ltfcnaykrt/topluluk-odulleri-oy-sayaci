@@ -1,0 +1,20 @@
+{
+  "cat_taninir": [
+    { "name": "OSET", "votes": 0 },
+    { "name": "SELÇUK ÜNİVERSİTESİ GİRİŞİMCİLİK VE KARİYER TOPLULUĞU", "votes": 0 },
+    { "name": "NECMETTİN ERBAKAN ÜNİVERSİTESİ TEKNOFEST TOPLULUĞU", "votes": 0 },
+    { "name": "SELÇUK ÜNİVERSİTESİ ELEKTRONİK SPORLAR TOPLULUĞU", "votes": 0 }
+  ],
+  "cat_sosyal": [
+    { "name": "OSET", "votes": 0 },
+    { "name": "SELÇUK ÜNİVERSİTESİ ELEKTRONİK SPORLAR TOPLULUĞU", "votes": 0 },
+    { "name": "SELÇUK ÜNİVERSİTESİ GENÇ HEMŞİRELER TOPLULUĞU", "votes": 0 },
+    { "name": "KTO KARATAY ÜNİVERSİTESİ PROAKTİF KARİYER VE ORGANİZASYON TOPLULUĞU", "votes": 0 }
+  ],
+  "cat_etkinlik": [
+    { "name": "KTO KARATAY ÜNİVERSİTESİ İŞLETME TOPLULUĞU", "votes": 0 },
+    { "name": "KONYA GIDA VE TARIM ÜNİVERSİTESİ E-SPOR TOPLULUĞU", "votes": 0 },
+    { "name": "NECMETTİN ERBAKAN ÜNİVERSİTESİ TEKNOFEST TOPLULUĞU", "votes": 0 },
+    { "name": "SELÇUK ÜNİVERSİTESİ CANSAĞLIĞI TOPLULUĞU", "votes": 0 }
+  ]
+}
